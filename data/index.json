@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:06:08.092Z",
+  "updated": "2026-12-05T01:34:57.878Z",
   "current": "2026-autumn",
   "seasons": [
     {
@@ -150,7 +150,7 @@
       "key": "2027-winter",
       "year": 2027,
       "season": "winter",
-      "count": 65
+      "count": 66
     }
   ]
 }
